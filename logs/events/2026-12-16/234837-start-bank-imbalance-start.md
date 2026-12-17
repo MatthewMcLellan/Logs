@@ -1,0 +1,23 @@
+# Start bank: batteries 0.79 V apart
+
+**Wed 16 Dec 2026, 23:48:37**
+
+Start bank is out of balance: its two batteries are 0.79 V apart (Starboard Starter 13.15 V, Port Starter 13.94 V), more than 0.50 V since 23:38.
+In a series bank both should read about the same. One is getting more charge than the other (a charger on one battery only), or one is weaker. Check that the bank's charger is connected across the whole bank.
+
+## Bank
+
+- **27.09 V** in all · its batteries 0.79 V apart (alarm above 0.50 V)
+- Starboard Starter: 13.15 V, 100%, Normal
+- Port Starter: 13.94 V, 94%, Charging
+
+## Other batteries
+
+- Electronic Controls: 13.78 V, 100%, Charging
+
+## Data
+
+- [Readings from the 2 hours before this alert](234837-start-bank-imbalance-start.csv) (CSV)
+- [All readings for 2026-12-16](../../readings/2026-12-16/)
+
+_Sent by your private Battery Monitor._
